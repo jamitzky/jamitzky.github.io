@@ -4,7 +4,7 @@ Personal GitHub Pages repository of **Ferdinand Jamitzky** hosting web projects 
 
 ## Featured Projects
 
-### 🦊 [Wordwood · Language Adventures](https://github.io)
+### 🦊 [Wordwood · Language Adventures](https://jamitzky.github.io/wordwood)
 An interactive, browser-based language learning adventure game. Accompany Fiete through a magical forest, solve language puzzles, and explore mysterious dungeons—completely free and without registration.
 
 - **Languages supported:** English, French, Italian, Spanish, Turkish, Japanese (Hiragana, Katakana, Kanji), and Chinese (Hanzi, Pinyin, Radicals) — with German as the base/support language (and UI available in multiple languages).
